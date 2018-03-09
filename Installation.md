@@ -6,4 +6,4 @@
 
 4. Drag everything inside the Libraries folder into the Rocket Libraries folder.
 
-5. Launch the server to generate the config, then proceed to the [Setup](https://gitlab.com/LoonePlugins/LoonePermissions/wikis/Commands) page!
+5. Launch the server to generate the config, then proceed to the [Setup](https://github.com/ChubbyQuokka/Loone-Permissions/wiki/Commands) page!
