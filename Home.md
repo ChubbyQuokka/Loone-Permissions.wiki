@@ -10,7 +10,7 @@ It generates three tables in the database! _loone_players_ to store what groups 
 
 ### Getting Started:
 
-Please continue to the [Installation](https://gitlab.com/LoonePlugins/LoonePermissions/wikis/Installation) page to get started with this plugin!
+Please continue to the [Installation](https://github.com/ChubbyQuokka/Loone-Permissions/wiki/Installation) page to get started with this plugin!
 
 ### Features:
 
